@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "What is supervised learning?",
+    "expected_answer": "Supervised learning uses labelled data.",
+    "keywords": ["supervised", "labelled", "data"]
+  },
+  {
+    "id": 2,
+    "question": "What is overfitting?",
+    "expected_answer": "Overfitting occurs when a model performs well on training data but poorly on unseen data.",
+    "keywords": ["training", "unseen", "data"]
+  }
+]
